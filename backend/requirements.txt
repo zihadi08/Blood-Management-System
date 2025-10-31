@@ -1,0 +1,5 @@
+django
+djangorestframework
+python-decouple
+rest_framework_simplejwt
+django-cors-headers
